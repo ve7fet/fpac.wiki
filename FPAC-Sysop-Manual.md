@@ -1,4 +1,4 @@
-#1.0 Introduction
+# 1.0 Introduction
 The ROSE protocol is based on the X.121 addressing scheme. It allows fast and efficient packet routing with a very small protocol overhead (only three bytes). FPAC is based on the ROSE protocol and has been written for the Linux OS. Linux FPAC is an extension of the TNC based ROSE switch and the DOS FPAC switch.
 
 FPAC includes a white pages system that records the address of each node and user on the system. This information can also be exchanged with every other connected FPAC node in the system. This allows users to connect to any KNOWN callsign without having to give any node or routing information.
@@ -16,8 +16,8 @@ There are many documents that relate to Linux and Packet Networking. I suggest y
 
 The two references below are excellent examples of what has been written.
 
-[Terry Dawson's (VK2KTJ) AX25 How-To] (http://www.linuxdocs.org/HOWTOs/AX25-HOWTO.html)
-[Bernard Pidoux's (F6BVP) Mini How-To] (http://rose.fpac.free.fr/MINI-HOWTO/)
+[Terry Dawson's (VK2KTJ) AX25 How-To](http://www.linuxdocs.org/HOWTOs/AX25-HOWTO.html)
+[Bernard Pidoux's (F6BVP) Mini How-To](http://rose.fpac.free.fr/MINI-HOWTO/)
 
 ## 1.4 FPAC Source
 The latest FPAC source package may be downloaded from:
@@ -156,23 +156,41 @@ If you decide to change their location, check the `fpac.sh` and/or `ax25-up` scr
 
 ## 3.2 List of FPAC Files
 `calld` receives calls from a remote BBS via TCP 
+
 `flexd` download and handles Flexnet destinations database 
+
 `fpac.sh` shell script to start/stop `fpac` 
+
 `fpaccfg` dumps the configuration of `fpac` 
+
 `fpacnode` the FPAC node 
+
 `fpacroute` daemon for traceroute 
+
 `fpacshell` runs a shell with MD5 protection 
+
 `fpacstat` computes the traffic statistics of the trunks 
+
 `fpacwdog` simple watchdog that sends a character to a serial port 
+
 `fpacwpd` the white pages database server daemon 
+
 `fpad` the FPAC pad. Access from/to AX25/NetRom/ROSE 
+
 `mailbbs` simple mailer to send FPAC's services messages to a BBS 
+
 `monitor` monitor the traffic on a port(s) 
+
 `remote` parallel port control program 
+
 `wpcmp` WP database compare utility 
+
 `wpedit` WP database callsign editor 
+
 `wpmaint` WP maintenance utility 
+
 `wpserv` WP database dump utility 
+
 `wpstress` obsolete - WP utility
 
 ## 3.3 Directories
@@ -579,6 +597,7 @@ DNIC = 3100
 # Primary 
 863494 = Arcade 
 End
+```
 
 The `DNIC` statement will define the DNIC for the addresses that follow.
 
