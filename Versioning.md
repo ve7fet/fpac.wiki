@@ -11,7 +11,7 @@ Version number may be appended by `–beta` or `-rc(1,2,3...)`. `Beta` versions 
 
 Periodically, source tarballs will be made available for download. These versions likely still contain bugs, but should be operational for the most part.
 
-If you want to be on the bleeding edge, anonymous SVN access is available to the source code repository. In there you will find branches related to the current stable release (in branches), and the mainline development version (in trunk).
+If you want to be on the bleeding edge, anonymous GIT access is available to the source code repository. In there you will find branches related to the current stable release (in branches), and the mainline development version (in master).
 
 The master version is not guaranteed to work at all. If you are lucky it should compile, use at your own risk. At some point the master will be broken off in to a branch and release built from it.
 
